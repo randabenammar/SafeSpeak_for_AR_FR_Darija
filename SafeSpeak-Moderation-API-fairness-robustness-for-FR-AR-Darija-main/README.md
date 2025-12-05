@@ -1,0 +1,3 @@
+﻿# SafeSpeak Moderation
+
+Multilingual toxicity detection and moderation system for French, Arabic, and Darija with a focus on fairness, robustness, and transparency.
